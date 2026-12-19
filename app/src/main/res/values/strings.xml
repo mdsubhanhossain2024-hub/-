@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">ঝিনাইগাতী টিভি</string>
+    <string name="brand_tagline">শেরপুর • বাংলাদেশ • বিশ্ব</string>
+    <string name="nav_live">লাইভ</string>
+    <string name="nav_channels">চ্যানেল</string>
+    <string name="nav_guide">সূচি</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <string name="badge_live">লাইভ</string>
+    <string name="badge_on_air">চলছে</string>
+    <string name="badge_hd">HD</string>
+    <string name="badge_custom">কাস্টম</string>
+    <string name="badge_bdix">পাবলিক</string>
+
+    <string name="section_featured_local">ঝিনাইগাতী ও স্থানীয় আয়োজন</string>
+    <string name="section_national">বাংলাদেশ জাতীয় চ্যানেল</string>
+    <string name="section_international">আন্তর্জাতিক সম্প্রচার</string>
+    <string name="section_favorites">আপনার প্রিয় চ্যানেল</string>
+    <string name="section_recent">সর্বশেষ দেখা</string>
+    <string name="section_local_bulletin">ঝিনাইগাতী কমিউনিটি আপডেট</string>
+
+    <string name="action_watch_live">লাইভ দেখুন</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_fullscreen">ফুলস্ক্রিন</string>
+    <string name="action_exit_fullscreen">ফুলস্ক্রিন বন্ধ করুন</string>
+    <string name="action_mute">মিউট করুন</string>
+    <string name="action_unmute">শব্দ চালু করুন</string>
+    <string name="action_play">চালান</string>
+    <string name="action_pause">থামান</string>
+    <string name="action_back">ফিরে যান</string>
+    <string name="action_favorite">প্রিয় তালিকায় রাখুন</string>
+    <string name="action_share">শেয়ার করুন</string>
+    <string name="action_quality">ভিডিও মান</string>
+    <string name="action_aspect">স্ক্রিন অনুপাত</string>
+    <string name="action_sleep_timer">স্লিপ টাইমার</string>
+    <string name="action_pip">ছোট স্ক্রিনে দেখুন</string>
+    <string name="action_add_stream">স্ট্রিম যোগ করুন</string>
+    <string name="action_sync_playlist">বাংলাদেশ তালিকা সিঙ্ক</string>
+    <string name="action_remind">মনে করান</string>
+    <string name="action_reminded">সেট করা আছে</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_save">চ্যানেল সেভ করুন</string>
+    <string name="action_live_edge">লাইভে ফিরুন</string>
+    <string name="action_switch_backup">বিকল্প ফিড চেষ্টা করুন</string>
+    <string name="action_clear_search">সার্চ মুছুন</string>
+    <string name="action_prev_channel">আগের চ্যানেল</string>
+    <string name="action_next_channel">পরের চ্যানেল</string>
+    <string name="action_voice_search">বাংলা ভয়েস সার্চ</string>
+    <string name="action_read_aloud">বাংলায় শুনুন</string>
+    <string name="action_tune_in">চালু করুন</string>
+    <string name="action_stop_voice">ভয়েস থামান</string>
+    <string name="action_test_voice">বাংলা ভয়েস পরীক্ষা করুন</string>
+
+    <string name="search_placeholder">স্থানীয়, দেশীয় বা আন্তর্জাতিক চ্যানেল খুঁজুন…</string>
+    <string name="voice_search_prompt">চ্যানেলের নাম বাংলায় বলুন…</string>
+    <string name="voice_search_unavailable">এই ডিভাইসে বাংলা ভয়েস সার্চ চালু নেই।</string>
+    <string name="voice_bangla_missing">ডিভাইসে বাংলা ভয়েস প্যাক (TTS) ইনস্টল না থাকলে সিস্টেম সেটিংস থেকে ডাউনলোড করুন।</string>
+    <string name="voice_test_sample">স্বাগতম ঝিনাইগাতী টিভিতে। এখন সব ঘোষণা বাংলায় শোনানো হবে।</string>
+
+    <string name="empty_favorites_title">এখনও কোনো প্রিয় চ্যানেল নেই</string>
+    <string name="empty_favorites_body">দ্রুত দেখার জন্য ঝিনাইগাতী, জাতীয় বা যেকোনো চ্যানেলের হার্ট আইকনে ট্যাপ করে প্রিয় তালিকায় রাখুন।</string>
+    <string name="empty_search_title">কোনো চ্যানেল পাওয়া যায়নি</string>
+    <string name="empty_search_body">অন্য নাম লিখে বা বাংলা ভয়েস সার্চ করে দেখুন, অথবা নিজস্ব HLS স্ট্রিম লিংক যোগ করুন।</string>
+    <string name="empty_guide_title">এই বিভাগে কোনো অনুষ্ঠান নেই</string>
+    <string name="empty_guide_body">আজকের বাংলাদেশ সময়ের অনুষ্ঠান সূচি দেখতে অন্য বিভাগ নির্বাচন করুন।</string>
+
+    <string name="player_connecting">লাইভ সম্প্রচারে সংযোগ হচ্ছে…</string>
+    <string name="player_buffering">বাফারিং হচ্ছে…</string>
+    <string name="player_offline_title">সম্প্রচার সাময়িকভাবে বন্ধ আছে</string>
+    <string name="player_offline_body">এই পাবলিক ফিডটি এখন অফলাইন বা সীমাবদ্ধ থাকতে পারে। বিকল্প ফিড অথবা পুনরায় চেষ্টা করুন।</string>
+    <string name="player_reconnecting_live">লাইভ থেকে পিছিয়ে গেছেন। সরাসরি লাইভে ফিরে যাচ্ছে…</string>
+
+    <string name="add_stream_title">নতুন লাইভ স্ট্রিম যোগ করুন</string>
+    <string name="add_stream_subtitle">ঝিনাইগাতী স্থানীয় কেবল, BDIX অথবা যেকোনো পাবলিক HLS (.m3u8) / MP4 লিংক যোগ করুন।</string>
+    <string name="add_stream_name_label">চ্যানেলের নাম</string>
+    <string name="add_stream_url_label">স্ট্রিম লিংক (https://…/index.m3u8)</string>
+    <string name="add_stream_category_label">বিভাগ</string>
+    <string name="add_stream_error_name">অনুগ্রহ করে চ্যানেলের নাম লিখুন।</string>
+    <string name="add_stream_error_url">সঠিক http:// অথবা https:// স্ট্রিম লিংক দিন।</string>
+
+    <string name="settings_playback_title">প্লেব্যাক ও অডিও</string>
+    <string name="settings_voice_title">বাংলা ভয়েস ঘোষণা</string>
+    <string name="settings_voice_desc">চ্যানেল পরিবর্তন, সার্চ ও কমিউনিটি খবর বাংলায় পড়ে শোনাবে</string>
+    <string name="settings_quality_title">ডিফল্ট ভিডিও মান</string>
+    <string name="settings_autoplay_title">অ্যাপ খুলে অটো-প্লে</string>
+    <string name="settings_autoplay_desc">অ্যাপ চালু হলেই সর্বশেষ দেখা চ্যানেল স্বয়ংক্রিয়ভাবে চলবে</string>
+    <string name="settings_datasaver_title">ডেটা সেভার মোড</string>
+    <string name="settings_datasaver_desc">মোবাইল নেটওয়ার্কে কম ডেটায় দেখার জন্য লো-বিটরেট ব্যবহার করবে</string>
+    <string name="settings_theme_title">ব্রডকাস্ট ডার্ক থিম</string>
+    <string name="settings_theme_desc">রাতের আরামদায়ক দেখার জন্য ডিপ এমেরাল্ড ডার্ক মোড চালু রাখুন</string>
+    <string name="settings_library_title">চ্যানেল তালিকা ও স্ট্রিম</string>
+    <string name="settings_sync_desc">iptv-org থেকে সর্বশেষ বাংলাদেশি পাবলিক টিভি চ্যানেল আনুন</string>
+    <string name="settings_custom_title">আপনার কাস্টম স্ট্রিম</string>
+    <string name="settings_about_title">ঝিনাইগাতী টিভি সম্পর্কে</string>
+    <string name="settings_about_desc">ঝিনাইগাতী (শেরপুর) থেকে বাংলাদেশের জাতীয় ও আন্তর্জাতিক সম্প্রচার দেখার কমিউনিটি লাইভ টিভি অ্যাপ। সব পাবলিক স্ট্রিম সংশ্লিষ্ট সম্প্রচারকারীদের নিজস্ব সম্পত্তি।</string>
+
+    <string name="sync_in_progress">বাংলাদেশের লাইভ চ্যানেল সিঙ্ক হচ্ছে…</string>
+    <string name="sync_success">%1$dটি পাবলিক বাংলাদেশি স্ট্রিম যোগ হয়েছে</string>
+    <string name="sync_none">তালিকা ইতিমধ্যেই আপডেট আছে</string>
+    <string name="sync_error">প্লেলিস্ট সার্ভারে সংযোগ করা যায়নি। ইন্টারনেট যাচাই করুন।</string>
+
+    <string name="cat_all">সব</string>
+    <string name="cat_local">স্থানীয়</string>
+    <string name="cat_national">জাতীয়</string>
+    <string name="cat_international">আন্তর্জাতিক</string>
+    <string name="cat_news">সংবাদ</string>
+    <string name="cat_culture">সংস্কৃতি</string>
+    <string name="cat_favorites">প্রিয়</string>
+
+    <string name="channels_subtitle">মোট %1$dটি চ্যানেল প্রস্তুত • স্থানীয়, দেশীয় ও বিশ্ব</string>
+    <string name="guide_subtitle">বাংলাদেশ সময় (UTC+6)</string>
+    <string name="settings_subtitle">ভয়েস, ভিডিও ও চ্যানেল সেটিংস</string>
+    <string name="section_featured_local_sub">গারো পাহাড় • শেরপুর • ময়মনসিংহ বিভাগ</string>
+    <string name="section_national_sub">ঢাকা নিউজরুম ও জাতীয় সম্প্রচার</string>
+    <string name="section_international_sub">ফ্রি-টু-এয়ার আন্তর্জাতিক সংবাদ চ্যানেল</string>
+    <string name="section_local_bulletin_sub">উপজেলা তথ্য ও বিশেষ আয়োজন</string>
+
+    <string name="nav_studio">স্টুডিও</string>
+    <string name="studio_title">ডিজিটাল নিউজ স্টুডিও</string>
+    <string name="studio_subtitle">ঝিনাইগাতী, শেরপুর • সংবাদ তৈরি, বাংলা ভয়েস সম্প্রচার ও ফেসবুক শেয়ার</string>
+    <string name="studio_ai_notice">রিয়েল এআই (Gemini) দিয়ে সংবাদ তৈরি করতে Firebase চালু করা প্রয়োজন। এখন নমুনা ড্রাফট দেখানো হচ্ছে—আপনি চাইলে ড্রাফট সম্পাদনা করে সরাসরি বাংলায় সম্প্রচার ও ফেসবুকে শেয়ার করতে পারবেন।</string>
+    <string name="studio_composer_title">স্থানীয় সংবাদ তৈরি করুন</string>
+    <string name="studio_composer_sub">বিষয় লিখুন বা বাংলায় বলুন, তারপর ইউনিয়ন ও বিভাগ বেছে নিন</string>
+    <string name="studio_topic_label">সংবাদের বিষয়</string>
+    <string name="studio_topic_hint">যেমন: গজনী অবকাশে পর্যটকদের ভিড় বা হাটের বাজারদর…</string>
+    <string name="studio_voice_prompt">সংবাদের বিষয়টি বাংলায় বলুন…</string>
+    <string name="studio_area_label">ঝিনাইগাতীর ইউনিয়ন / এলাকা</string>
+    <string name="studio_style_label">সংবাদের ধরন</string>
+    <string name="studio_generate_btn">সংবাদ ড্রাফট তৈরি করুন</string>
+    <string name="studio_generating">ড্রাফট তৈরি হচ্ছে…</string>
+    <string name="studio_draft_title">সম্প্রচার ড্রাফট ও স্ক্রিপ্ট</string>
+    <string name="studio_sample_badge">নমুনা ড্রাফট</string>
+    <string name="studio_headline_label">শিরোনাম (সম্পাদনাযোগ্য)</string>
+    <string name="studio_script_label">সংবাদ পাঠকের স্ক্রিপ্ট (বাংলা ভয়েস)</string>
+    <string name="studio_broadcast_voice_btn">বাংলায় সম্প্রচার করুন</string>
+    <string name="studio_facebook_share_btn">ফেসবুকে শেয়ার করুন</string>
+    <string name="studio_pin_home_btn">হোমে সেভ করুন</string>
+    <string name="studio_saved_title">সেভ করা বুলেটিনসমূহ</string>
+    <string name="studio_saved_sub">যেকোনো সময় বাংলায় শুনুন বা ফেসবুকে শেয়ার করুন</string>
+    <string name="studio_open_pill">নিউজ স্টুডিও</string>
+
+    <string name="nav_news">নিউজ</string>
+    <string name="news_hub_title">দৈনিক সংবাদ ও শেরপুর</string>
+    <string name="news_hub_subtitle">প্রথম আলো, বিবিসি বাংলা, জাগো নিউজ, ঢাকা পোস্ট ও শেরপুর ৫ উপজেলা</string>
+    <string name="news_daily_list_title">সর্বশেষ বাংলা সংবাদ</string>
+    <string name="news_daily_list_sub">সরাসরি অনলাইন নিউজ ফিড থেকে সংগৃহীত</string>
+    <string name="news_loading">লাইভ সংবাদ লোড হচ্ছে…</string>
+    <string name="news_empty_filter">এই ফিল্টারে এখন কোনো সংবাদ পাওয়া যায়নি।</string>
+    <string name="news_show_all_btn">সব সংবাদ দেখুন</string>
+    <string name="news_send_studio_btn">স্টুডিওতে নিন</string>
+    <string name="news_open_article">মূল খবর পড়ুন</string>
+    <string name="sherpur_five_upazila_title">শেরপুর জেলার ৫ উপজেলা</string>
+    <string name="home_open_youtube_pill">ইউটিউব লাইভ</string>
+    <string name="home_open_reporter_pill">সাংবাদিক ডেস্ক</string>
+    <string name="home_open_guide_pill">অনুষ্ঠান সূচি</string>
+    <string name="studio_youtube_share_btn">ইউটিউব/শেয়ার</string>
+
+    <string name="go_live_title">সরাসরি লাইভে যান</string>
+    <string name="go_live_sub">এক ট্যাপেই ফেসবুক লাইভ বা ইউটিউব লাইভ স্টুডিও চালু করুন</string>
+    <string name="go_live_youtube_btn">ইউটিউবে লাইভ যান</string>
+    <string name="go_live_facebook_btn">ফেসবুকে লাইভ যান</string>
+    <string name="youtube_add_title">ইউটিউব লাইভ অনুষ্ঠান যোগ করুন</string>
+    <string name="youtube_add_sub">যেকোনো ইউটিউব লাইভ লিংক বা ভিডিও আইডি দিয়ে সরাসরি অ্যাপে দেখান</string>
+    <string name="youtube_event_title_label">অনুষ্ঠানের শিরোনাম</string>
+    <string name="youtube_event_title_hint">যেমন: ঝিনাইগাতী ওয়াজ / খেলা / আলোচনা লাইভ</string>
+    <string name="youtube_url_label">ইউটিউব লাইভ লিংক বা ভিডিও ID</string>
+    <string name="youtube_invalid_url">সঠিক ইউটিউব লিংক বা ১১ অক্ষরের ভিডিও ID দিন।</string>
+    <string name="youtube_play_btn">এখনই চালান</string>
+    <string name="youtube_save_btn">তালিকায় সেভ করুন</string>
+    <string name="youtube_open_app_btn">ইউটিউবে খুলুন</string>
+    <string name="youtube_search_jhenaigati_btn">ইউটিউবে ঝিনাইগাতী লাইভ খুঁজুন</string>
+    <string name="youtube_saved_title">সেভ করা ইউটিউব লাইভ তালিকা</string>
+    <string name="youtube_saved_sub">যেকোনো সময় অ্যাপের ভেতরে দেখুন বা ফেসবুকে শেয়ার করুন</string>
+
+    <string name="reporter_sync_notice">অন্যান্য সাংবাদিকের ডিভাইস থেকে রিয়েল-টাইমে রিপোর্ট সিঙ্ক করতে Firebase চালু করা প্রয়োজন। এখন রিপোর্টগুলো এই ডিভাইসে সেভ হয় এবং এক ট্যাপেই হোয়াটসঅ্যাপ/ফেসবুকে নিউজরুমে পাঠানো যায়।</string>
+    <string name="reporter_desk_title">সাংবাদিক কানেক্ট ডেস্ক</string>
+    <string name="reporter_desk_sub">শেরপুরের ৫ উপজেলা থেকে সরাসরি মাঠ রিপোর্ট যুক্ত করুন ও সম্প্রচার করুন</string>
+    <string name="reporter_name_label">সাংবাদিকের নাম</string>
+    <string name="reporter_role_label">পদবি / বিট</string>
+    <string name="reporter_upazila_label">উপজেলা নির্বাচন করুন</string>
+    <string name="reporter_headline_label">রিপোর্টের শিরোনাম</string>
+    <string name="reporter_body_label">মাঠের বিস্তারিত খবর (ভয়েস বা টাইপ)</string>
+    <string name="reporter_live_url_label">লাইভ ভিডিও লিংক (ঐচ্ছিক)</string>
+    <string name="reporter_submit_btn">রিপোর্ট যুক্ত করুন</string>
+    <string name="reporter_whatsapp_btn">গ্রুপে পাঠান</string>
+    <string name="reporter_send_btn">রিপোর্ট পাঠান</string>
+    <string name="reporter_live_feed_title">সরাসরি মাঠ রিপোর্টসমূহ</string>
+    <string name="reporter_live_feed_sub">শেরপুরের ৫ উপজেলার প্রতিনিধিদের পাঠানো আপডেট</string>
+
+    <string name="cd_channel_artwork">%1$s চ্যানেলের পোস্টার</string>
+    <string name="cd_brand_emblem">ঝিনাইগাতী টিভি লোগো</string>
+    <string name="cd_live_dot">লাইভ নির্দেশক</string>
+</resources>

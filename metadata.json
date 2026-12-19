@@ -1,0 +1,8 @@
+{
+  "name": "ঝিনাইগাতী টিভি",
+  "description": "ঝিনাইগাতী স্থানীয়, বাংলাদেশ জাতীয় ও আন্তর্জাতিক লাইভ টিভি — বাংলা ইন্টারফেস ও বাংলা ভয়েসসহ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
